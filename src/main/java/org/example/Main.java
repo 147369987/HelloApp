@@ -1,9 +1,10 @@
 package org.example;
 
-//UC1 - Print Hello World
+//UC2 - Print Hello
 
-public class UC1 {
+public class UC2 {
     public static void main(String[] args){
-        System.out.println("Hello World!");
+        String name = args[0];
+        System.out.println("Hello, " +name+ "!");
     }
 }
